@@ -1,0 +1,66 @@
+2026-04-13 16:07:33,851 - __main__ - INFO - uygulama baaşladı
+2026-04-13 16:22:46,005 - __main__ - INFO - uygulama baaşladı
+2026-04-13 16:22:46,006 - __main__ - INFO - api key okunuyor
+2026-04-13 16:24:53,732 - __main__ - INFO - uygulama baaşladı
+2026-04-13 16:24:53,733 - __main__ - INFO - api key okunuyor
+2026-04-13 16:28:04,951 - __main__ - INFO - uygulama baaşladı
+2026-04-13 16:28:04,952 - __main__ - INFO - api key okunuyor
+2026-04-13 16:28:05,008 - __main__ - INFO - Chat model kuruldu. 
+2026-04-13 16:41:02,210 - __main__ - INFO - uygulama baaşladı
+2026-04-13 16:41:02,210 - __main__ - INFO - api key okunuyor
+2026-04-13 16:41:02,261 - __main__ - INFO - Chat model kuruldu. 
+2026-04-13 16:41:09,994 - __main__ - INFO - Hi there! How can I help you today?
+2026-04-13 17:02:53,303 - __main__ - INFO - uygulama baaşladı
+2026-04-13 17:02:53,304 - __main__ - INFO - api key okunuyor
+2026-04-13 17:02:53,357 - __main__ - INFO - Chat model kuruldu. 
+2026-04-13 17:02:53,359 - __main__ - INFO - sentiment hatasız çalışıyor
+2026-04-13 17:25:04,790 - __main__ - INFO - uygulama baaşladı
+2026-04-13 17:25:04,790 - __main__ - INFO - api key okunuyor
+2026-04-13 17:25:04,841 - __main__ - INFO - Chat model kuruldu. 
+2026-04-13 17:25:04,843 - __main__ - INFO - sentiment hatasız çalışıyor
+2026-04-13 17:25:04,843 - __main__ - INFO - 
+--- Analysis 1 ---
+2026-04-13 17:25:04,843 - __main__ - INFO - Input Text: "I absolutely love this product! It's fantastic."
+2026-04-13 17:25:07,225 - __main__ - INFO - Sentiment: SimpleSentiment.POSITIVE
+2026-04-13 17:25:07,226 - __main__ - INFO - Reason: The text uses strong positive language such as "absolutely love" and "fantastic" to express clear approval for the product.
+2026-04-13 17:25:07,226 - __main__ - INFO - Confidence: 1.0
+2026-04-13 17:25:07,226 - __main__ - INFO - 
+--- Analysis 2 ---
+2026-04-13 17:25:07,226 - __main__ - INFO - Input Text: "The service was terrible and the food was cold."
+2026-04-13 17:25:08,513 - __main__ - INFO - Sentiment: SimpleSentiment.NEGATIVE
+2026-04-13 17:25:08,513 - __main__ - INFO - Reason: The text explicitly uses negative descriptors such as "terrible" for the service and "cold" for the food, indicating a highly unsatisfactory experience.
+2026-04-13 17:25:08,514 - __main__ - INFO - Confidence: 1.0
+2026-04-13 17:25:08,514 - __main__ - INFO - 
+--- Analysis 3 ---
+2026-04-13 17:25:08,514 - __main__ - INFO - Input Text: "The sky is blue today."
+2026-04-13 17:25:09,949 - __main__ - INFO - Sentiment: SimpleSentiment.NEUTRAL
+2026-04-13 17:25:09,949 - __main__ - INFO - Reason: The text is a simple, factual observation about the sky's color without expressing any positive or negative feelings or opinions.
+2026-04-13 17:25:09,949 - __main__ - INFO - Confidence: 1.0
+2026-04-13 17:25:09,949 - __main__ - INFO - 
+--- Analysis 4 ---
+2026-04-13 17:25:09,949 - __main__ - INFO - Input Text: "What a wonderful surprise, I'm so happy!"
+2026-04-13 17:25:12,201 - __main__ - INFO - Sentiment: SimpleSentiment.POSITIVE
+2026-04-13 17:25:12,201 - __main__ - INFO - Reason: The text explicitly uses positive language such as "wonderful surprise" and "so happy" to express joy and delight.
+2026-04-13 17:25:12,201 - __main__ - INFO - Confidence: 0.99
+2026-04-13 17:25:12,201 - __main__ - INFO - 
+--- Analysis 5 ---
+2026-04-13 17:25:12,201 - __main__ - INFO - Input Text: "I'm very disappointed with the outcome."
+2026-04-13 17:25:13,530 - __main__ - INFO - Sentiment: SimpleSentiment.NEGATIVE
+2026-04-13 17:25:13,530 - __main__ - INFO - Reason: The text explicitly states 'I'm very disappointed,' which is a strong indicator of negative emotion regarding the outcome.
+2026-04-13 17:25:13,531 - __main__ - INFO - Confidence: 0.98
+2026-04-13 17:25:13,531 - __main__ - INFO - 
+--- Analysis 6 ---
+2026-04-13 17:25:13,531 - __main__ - INFO - Input Text: "The book is exactly 300 pages long."
+2026-04-13 17:25:15,305 - __main__ - INFO - Sentiment: SimpleSentiment.NEUTRAL
+2026-04-13 17:25:15,305 - __main__ - INFO - Reason: The text is a purely factual statement about the length of a book, containing no emotional or evaluative language.
+2026-04-13 17:25:15,306 - __main__ - INFO - Confidence: 1.0
+2026-04-13 17:25:15,306 - __main__ - INFO - 
+--- Analysis 7 ---
+2026-04-13 17:25:15,306 - __main__ - INFO - Input Text: "This news has made my day so much better!"
+2026-04-13 17:25:50,703 - __main__ - ERROR - Hata oluştu: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-04-13 17:25:50,704 - __main__ - INFO - 
+--- Analysis 8 ---
+2026-04-13 17:25:50,704 - __main__ - INFO - Input Text: "I'm truly upset by the constant delays."
+2026-04-13 17:26:10,264 - __main__ - INFO - Sentiment: SimpleSentiment.NEGATIVE
+2026-04-13 17:26:10,265 - __main__ - INFO - Reason: The user explicitly states 'I'm truly upset' which is a strong indicator of negative emotion.
+2026-04-13 17:26:10,265 - __main__ - INFO - Confidence: 0.98
